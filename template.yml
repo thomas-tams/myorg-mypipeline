@@ -1,0 +1,7 @@
+author: Thomas
+description: '1234'
+force: true
+name: mypipeline
+org: myorg
+skip_features: []
+version: 1.0.0dev
